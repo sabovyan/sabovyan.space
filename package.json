@@ -9,7 +9,7 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "deploy": "bun run build && bunx wrangler pages deploy dist --project-name=sabovyan-space",
+    "deploy": "bun run build && bunx wrangler deploy",
     "preview": "astro preview",
     "astro": "astro"
   },
