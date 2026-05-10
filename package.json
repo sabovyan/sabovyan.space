@@ -1,0 +1,19 @@
+{
+  "name": "sabovyan.space",
+  "type": "module",
+  "version": "0.0.1",
+  "packageManager": "bun@1.3.1",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "deploy": "bun run build && bunx wrangler pages deploy dist --project-name=sabovyan-space",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "astro": "^6.3.1"
+  }
+}
