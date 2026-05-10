@@ -1,6 +1,6 @@
 {
-	"name": "Counter",
-	"short_name": "Counter",
+	"name": "Workout Timer",
+	"short_name": "Workout",
 	"description": "Workout timers for sabovyan.space",
 	"start_url": "/counter",
 	"scope": "/",
